@@ -1,0 +1,35 @@
+name: 1. Unpack APK ke Repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # Izin wajib agar Actions bisa push hasil bongkaran ke repo
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unduh APK dari GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download v1.0 --repo ${{ github.repository }} --pattern "*.apk" --output app.apk
+
+      - name: Setup & Jalankan APKTool
+        run: |
+          wget -q https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.9.3.jar -O apktool.jar
+          java -jar apktool.jar d app.apk -o apk_unpacked -f
+          rm app.apk apktool.jar
+
+      - name: Commit Hasil Bongkaran ke Repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add apk_unpacked
+          git commit -m "Unpack APK untuk diedit" || exit 0
+          git push
+
