@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="interact_description">"Habang tumatakbo ang live, kayang patakbuhin ng mga trigger na itinakda mo (gift, like, chat, sticker) ang mga hakbang sa teleponong ito nang magkakasunod: i-tap o pindutin nang matagal ang isang point, mag-swipe sa kahit anong direksyon, Home, Bumalik, at Recent apps.
+
+Hindi binabasa ng serbisyong ito ang screen at hindi ito tumatanggap ng laman ng ibang app. Ino-on lang ito ng Streamingin habang may live at ino-off ulit pagkatapos nito, para mabuksan pa rin ang mga banking app. Hindi tumatakbo ang mga hakbang kapag naka-pause, habang nasa harap ang sariling screen ng Streamingin, o habang wala sa harap ang ibinahaging app."</string>
+    <string name="interact_summary">Kayang mag-tap, mag-swipe, at pumindot ng Home, Bumalik, at Recent apps sa teleponong ito ang mga trigger ng live.</string>
+    <string name="mic_share_description">"Sa iisang app lang ibinibigay ng Android ang mikropono. Habang ginagamit ng voice chat ng game (o ng Discord) ang mic, katahimikan lang ang nakukuha ng Mode B na live ng Streamingin. Sa serbisyong ito, pinapayagan ng Android ang Streamingin na makinig din sa mic kasabay ng game — naririnig ka pa rin ng mga kakampi mo, pati ng mga manonood.
+
+Hindi binabasa ng serbisyong ito ang screen, hindi ito tumatanggap ng laman ng ibang app, at wala itong ibang ginagawa bukod doon."</string>
+    <string name="mic_share_summary">Pumapasok pa rin sa live ang boses mo habang ginagamit ng voice chat ng game ang mic.</string>
+</resources>

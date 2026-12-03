@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">ऑटोमैटिक तरीके से जानकारी भरने की सुविधा</string>
+    <string name="close_sheet">शीट बंद करें</string>
+    <string name="common_google_play_services_enable_button">चालू करें</string>
+    <string name="common_google_play_services_enable_text">जब तक आप Google Play सेवाएं चालू नहीं करते, %1$s काम नहीं करेगा.</string>
+    <string name="common_google_play_services_enable_title">Google Play सेवाएं चालू करें</string>
+    <string name="common_google_play_services_install_button">इंस्टॉल करें</string>
+    <string name="common_google_play_services_install_text">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा जो आपके डिवाइस में उपलब्ध नहीं हैं.</string>
+    <string name="common_google_play_services_install_title">Google Play सेवाएं इंस्टॉल करें</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play सेवाएं उपलब्ध हैं</string>
+    <string name="common_google_play_services_notification_ticker">Google Play सेवाओं से जुड़ी गड़बड़ी</string>
+    <string name="common_google_play_services_unknown_issue">%1$s को Google Play सेवाओं के साथ समस्या आ रही है. कृपया फिर से कोशिश करें.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा, जो आपके डिवाइस पर काम नहीं करती हैं.</string>
+    <string name="common_google_play_services_update_button">अपडेट करें</string>
+    <string name="common_google_play_services_update_text">%1$s तब तक नहीं चलेगा जब तक आप Google Play सेवाओं को अपडेट नहीं करते.</string>
+    <string name="common_google_play_services_update_title">Google Play सेवाओं को अपडेट करें</string>
+    <string name="common_google_play_services_updating_text">%1$s उन Google Play सेवाओं के बिना नहीं चलेगा जो अभी अपडेट हो रही हैं.</string>
+    <string name="common_google_play_services_wear_update_text">Google Play सेवाओं के नए वर्शन की ज़रूरत है. यह जल्द ही अपने आप अपडेट हो जाएगा.</string>
+    <string name="common_open_on_phone">फ़ोन पर खोलें</string>
+    <string name="default_error_message">अमान्य इनपुट</string>
+    <string name="default_popup_window_title">पॉप-अप विंडो</string>
+    <string name="in_progress">जारी है</string>
+    <string name="indeterminate">कुछ विकल्पों को चुना गया</string>
+    <string name="interact_description">"लाइव के दौरान, आपके सेट किए ट्रिगर (गिफ़्ट, लाइक, चैट, स्टिकर) इस फ़ोन पर क्रम से स्टेप चला सकते हैं: किसी पॉइंट पर टैप करना या दबाकर रखना, किसी भी दिशा में स्वाइप, होम, बैक और हाल के ऐप।
+
+यह सेवा स्क्रीन नहीं पढ़ती और दूसरे ऐप की सामग्री नहीं लेती। Streamingin इसे सिर्फ़ लाइव के दौरान चालू करता है और लाइव के बाद फिर बंद कर देता है, ताकि बैंकिंग ऐप खुलते रहें। पॉज़ के दौरान, Streamingin की अपनी स्क्रीन सामने होने पर, या शेयर किया गया ऐप छोड़ देने पर स्टेप नहीं चलते।"</string>
+    <string name="interact_summary">लाइव ट्रिगर इस फ़ोन पर टैप, स्वाइप, होम, बैक और हाल के ऐप चला सकते हैं।</string>
+    <string name="m3c_bottom_sheet_collapse_description">बॉटम शीट को छोटा करें</string>
+    <string name="m3c_bottom_sheet_dismiss_description">बॉटम शीट को खारिज करें</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">खींचकर छोड़ने वाला हैंडल</string>
+    <string name="m3c_bottom_sheet_expand_description">बॉटम शीट को बड़ा करें</string>
+    <string name="m3c_bottom_sheet_pane_title">बॉटम शीट</string>
+    <string name="m3c_dialog">डायलॉग</string>
+    <string name="mic_share_description">"Android माइक्रोफ़ोन सिर्फ़ एक ऐप को देता है। जब गेम का वॉइस चैट (या Discord) माइक इस्तेमाल करता है, तो Streamingin के Mode B लाइव में खामोशी जाती है। इस सेवा से Android, Streamingin को गेम के साथ-साथ माइक सुनने देता है — आपके टीम के साथी आपको सुनते रहते हैं, और दर्शक भी।
+
+यह सेवा स्क्रीन नहीं पढ़ती, दूसरे ऐप की सामग्री नहीं लेती, और इसके अलावा कुछ नहीं करती।"</string>
+    <string name="mic_share_summary">गेम का वॉइस चैट माइक इस्तेमाल करते समय भी आपकी आवाज़ लाइव में जाती रहती है।</string>
+    <string name="not_selected">नहीं चुना गया</string>
+    <string name="selected">चुना गया</string>
+    <string name="state_empty">कोई भी तार नहीं लगा है</string>
+    <string name="state_off">बंद है</string>
+    <string name="state_on">चालू है</string>
+    <string name="switch_role">स्विच करें</string>
+    <string name="tab">टैब</string>
+    <string name="template_percent">%1$d प्रतिशत.</string>
+    <string name="tooltip_description">टूलटिप</string>
+    <string name="tooltip_label">टूलटिप दिखाएं</string>
+</resources>

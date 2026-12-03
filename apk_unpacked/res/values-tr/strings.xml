@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">Otomatik doldurma</string>
+    <string name="close_sheet">Sayfayı kapat</string>
+    <string name="common_google_play_services_enable_button">Etkinleştir</string>
+    <string name="common_google_play_services_enable_text">Google Play hizmetlerini etkinleştirmezseniz %1$s çalışmaz.</string>
+    <string name="common_google_play_services_enable_title">Google Play hizmetlerini etkinleştirin</string>
+    <string name="common_google_play_services_install_button">Yükle</string>
+    <string name="common_google_play_services_install_text">%1$s, şu anda cihazınızda bulunmayan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string name="common_google_play_services_install_title">Google Play hizmetlerini edinin</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play hizmetlerinin kullanılabilirliği</string>
+    <string name="common_google_play_services_notification_ticker">Google Play Hizmetleri hatası</string>
+    <string name="common_google_play_services_unknown_issue">%1$s, Google Play hizmetleriyle ilgili sorun yaşıyor. Lütfen tekrar deneyin.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s, Google Play hizmetleri olmadan çalışmaz ve bu hizmetler cihazınız tarafından desteklenmiyor.</string>
+    <string name="common_google_play_services_update_button">Güncelle</string>
+    <string name="common_google_play_services_update_text">Google Play hizmetlerini güncellemezseniz %1$s çalışmayacak.</string>
+    <string name="common_google_play_services_update_title">Google Play hizmetlerini güncelleyin</string>
+    <string name="common_google_play_services_updating_text">%1$s, şu anda güncellenmekte olan Google Play hizmetleri olmadan çalışmaz.</string>
+    <string name="common_google_play_services_wear_update_text">Google Play hizmetlerinin yeni sürümü gerekiyor. Kendisini kısa süre içinde güncelleyecektir.</string>
+    <string name="common_open_on_phone">Telefonda aç</string>
+    <string name="default_error_message">Geçersiz giriş</string>
+    <string name="default_popup_window_title">Pop-up Pencere</string>
+    <string name="in_progress">Devam ediyor</string>
+    <string name="indeterminate">Kısmi olarak kontrol edildi</string>
+    <string name="interact_description">"Canlı yayın sürerken ayarladığınız tetikleyiciler (hediye, beğeni, sohbet, çıkartma) bu telefonda adımları sırayla çalıştırabilir: belirli bir noktaya dokunma veya basılı tutma, her yöne kaydırma, Ana ekran, Geri ve Son uygulamalar.
+
+Bu hizmet ekranı okumaz ve diğer uygulamaların içeriğini almaz. Streamingin onu yalnızca canlı yayın sırasında açar ve canlı yayından sonra tekrar kapatır; böylece bankacılık uygulamaları yine açılabilir. Duraklatılmışken, Streamingin'in kendi ekranı öndeyken veya paylaşılan uygulamadan çıkılmışken adımlar çalışmaz."</string>
+    <string name="interact_summary">Canlı yayın tetikleyicileri bu telefonda dokunabilir, kaydırabilir ve Ana ekran, Geri ile Son uygulamalar tuşlarına basabilir.</string>
+    <string name="m3c_bottom_sheet_collapse_description">Alt sayfayı daralt</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Alt sayfayı kapat</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Sürükleme tutamacı</string>
+    <string name="m3c_bottom_sheet_expand_description">Alt sayfayı genişlet</string>
+    <string name="m3c_bottom_sheet_pane_title">Alt Sayfa</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="mic_share_description">"Android mikrofonu yalnızca tek bir uygulamaya verir. Bir oyunun sesli sohbeti (veya Discord) mikrofonu kullanırken Streamingin'in Mode B canlı yayınına yalnızca sessizlik gelir. Bu hizmetle Android, Streamingin'in mikrofonu oyunla birlikte duymasına izin verir — takım arkadaşlarınız sizi duymaya devam eder, izleyicileriniz de.
+
+Bu hizmet ekranı okumaz, diğer uygulamaların içeriğini almaz ve bunun dışında hiçbir şey yapmaz."</string>
+    <string name="mic_share_summary">Bir oyunun sesli sohbeti mikrofonu kullanırken sesiniz yine de canlı yayına ulaşır.</string>
+    <string name="not_selected">Seçili değil</string>
+    <string name="selected">Seçili</string>
+    <string name="state_empty">Boş</string>
+    <string name="state_off">Kapalı</string>
+    <string name="state_on">Açık</string>
+    <string name="switch_role">Anahtar</string>
+    <string name="tab">Sekme</string>
+    <string name="template_percent">Yüzde %1$d.</string>
+    <string name="tooltip_description">ipucu</string>
+    <string name="tooltip_label">ipucunu göster</string>
+</resources>

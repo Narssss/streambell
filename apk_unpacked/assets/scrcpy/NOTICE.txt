@@ -1,0 +1,5 @@
+scrcpy-server v4.1 — Copyright (C) 2018 Genymobile, Copyright (C) 2018-2026 Romain Vimont.
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Source: https://github.com/Genymobile/scrcpy (tag v4.1). Shipped unmodified; Streamingin runs it on
+another phone the streamer connects over USB (with USB debugging allowed there) to show that
+phone's screen and sound in the stream.

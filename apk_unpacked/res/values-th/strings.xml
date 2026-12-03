@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">ป้อนข้อความอัตโนมัติ</string>
+    <string name="close_sheet">ปิดชีต</string>
+    <string name="common_google_play_services_enable_button">เปิดใช้</string>
+    <string name="common_google_play_services_enable_text">%1$s จะไม่ทำงานจนกว่าคุณจะเปิดใช้บริการ Google Play</string>
+    <string name="common_google_play_services_enable_title">เปิดใช้บริการ Google Play</string>
+    <string name="common_google_play_services_install_button">ติดตั้ง</string>
+    <string name="common_google_play_services_install_text">%1$s จะไม่ทำงานหากไม่มีบริการ Google Play ซี่งไม่มีในอุปกรณ์ของคุณ</string>
+    <string name="common_google_play_services_install_title">ติดตั้งบริการ Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">ความพร้อมใช้งานของบริการ Google Play</string>
+    <string name="common_google_play_services_notification_ticker">ข้อผิดพลาดของบริการ Google Play</string>
+    <string name="common_google_play_services_unknown_issue">%1$s มีปัญหาเกี่ยวกับบริการของ Google Play โปรดลองอีกครั้ง</string>
+    <string name="common_google_play_services_unsupported_text">%1$s จะไม่ทำงานหากไม่มีบริการ Google Play ซึ่งอุปกรณ์ของคุณไม่สนับสนุน</string>
+    <string name="common_google_play_services_update_button">อัปเดต</string>
+    <string name="common_google_play_services_update_text">%1$s จะไม่ทำงานจนกว่าคุณจะอัปเดตบริการ Google Play</string>
+    <string name="common_google_play_services_update_title">อัปเดตบริการ Google Play</string>
+    <string name="common_google_play_services_updating_text">%1$s จะไม่ทำงานหากไม่มีบริการ Google Play ซึ่งกำลังอัปเดตอยู่ในขณะนี้</string>
+    <string name="common_google_play_services_wear_update_text">จำเป็นต้องใช้บริการ Google Play เวอร์ชันใหม่ ซึ่งจะอัปเดตอัตโนมัติในอีกไม่ช้า</string>
+    <string name="common_open_on_phone">เปิดบนโทรศัพท์</string>
+    <string name="default_error_message">อินพุตไม่ถูกต้อง</string>
+    <string name="default_popup_window_title">หน้าต่างป๊อปอัป</string>
+    <string name="in_progress">กำลังดำเนินการ</string>
+    <string name="indeterminate">เลือกบางส่วน</string>
+    <string name="interact_description">"ขณะไลฟ์ ทริกเกอร์ที่คุณตั้งไว้ (ของขวัญ ถูกใจ แชต สติกเกอร์) สามารถทำขั้นตอนต่างๆ บนมือถือเครื่องนี้ตามลำดับได้: แตะหรือกดค้างที่จุดที่กำหนด ปัดไปทุกทิศทาง หน้าแรก ย้อนกลับ และแอปล่าสุด
+
+บริการนี้ไม่อ่านหน้าจอและไม่รับเนื้อหาของแอปอื่น Streamingin จะเปิดบริการนี้เฉพาะระหว่างไลฟ์และปิดอีกครั้งหลังไลฟ์ เพื่อให้แอปธนาคารยังเปิดได้ ขั้นตอนจะไม่ทำงานขณะ หยุดชั่วคราว ขณะหน้าจอของ Streamingin เองอยู่ด้านหน้า หรือขณะที่ออกจากแอปที่แชร์ไว้"</string>
+    <string name="interact_summary">ทริกเกอร์ไลฟ์สามารถแตะ ปัด และกดปุ่ม หน้าแรก ย้อนกลับ และแอปล่าสุด บนมือถือเครื่องนี้ได้</string>
+    <string name="m3c_bottom_sheet_collapse_description">ยุบ Bottom Sheet</string>
+    <string name="m3c_bottom_sheet_dismiss_description">ปิด Bottom Sheet</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">แฮนเดิลการลาก</string>
+    <string name="m3c_bottom_sheet_expand_description">ขยาย Bottom Sheet</string>
+    <string name="m3c_bottom_sheet_pane_title">Bottom Sheet</string>
+    <string name="m3c_dialog">กล่องโต้ตอบ</string>
+    <string name="mic_share_description">"Android ให้ไมโครโฟนกับแอปได้ทีละแอปเท่านั้น ขณะที่วอยซ์แชตของเกม (หรือ Discord) ใช้ไมค์ ไลฟ์ Mode B ของ Streamingin จะได้แต่ความเงียบ บริการนี้ทำให้ Android อนุญาตให้ Streamingin ฟังไมค์ร่วมกับเกมได้ — เพื่อนร่วมทีมยังได้ยินเสียงคุณ และผู้ชมก็ได้ยินด้วย
+
+บริการนี้ไม่อ่านหน้าจอ ไม่รับเนื้อหาของแอปอื่น และไม่ทำสิ่งอื่นใดนอกจากนี้"</string>
+    <string name="mic_share_summary">เสียงของคุณยังเข้าไลฟ์ขณะวอยซ์แชตของเกมใช้ไมค์</string>
+    <string name="not_selected">ไม่ได้เลือก</string>
+    <string name="selected">เลือกไว้</string>
+    <string name="state_empty">ว่าง</string>
+    <string name="state_off">ปิดอยู่</string>
+    <string name="state_on">เปิดอยู่</string>
+    <string name="switch_role">เปลี่ยน</string>
+    <string name="tab">แท็บ</string>
+    <string name="template_percent">%1$d เปอร์เซ็นต์</string>
+    <string name="tooltip_description">เคล็ดลับเครื่องมือ</string>
+    <string name="tooltip_label">แสดงเคล็ดลับเครื่องมือ</string>
+</resources>

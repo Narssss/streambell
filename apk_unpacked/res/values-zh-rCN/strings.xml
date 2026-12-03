@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">自动填充</string>
+    <string name="close_sheet">关闭工作表</string>
+    <string name="common_google_play_services_enable_button">启用</string>
+    <string name="common_google_play_services_enable_text">您必须先启用 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_enable_title">启用 Google Play 服务</string>
+    <string name="common_google_play_services_install_button">安装</string>
+    <string name="common_google_play_services_install_text">您的设备没有安装 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_install_title">获取 Google Play 服务</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 服务的适用范围</string>
+    <string name="common_google_play_services_notification_ticker">Google Play服务出错</string>
+    <string name="common_google_play_services_unknown_issue">%1$s无法访问 Google Play 服务，请重试。</string>
+    <string name="common_google_play_services_unsupported_text">您的设备不支持 Google Play 服务，因此无法运行%1$s。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">您必须先更新 Google Play 服务，然后才能运行%1$s。</string>
+    <string name="common_google_play_services_update_title">更新 Google Play 服务</string>
+    <string name="common_google_play_services_updating_text">Google Play 服务当前正在更新，因此您无法运行%1$s。</string>
+    <string name="common_google_play_services_wear_update_text">必须使用新版 Google Play 服务。该服务很快就会自行更新。</string>
+    <string name="common_open_on_phone">在手机上打开</string>
+    <string name="default_error_message">输入无效</string>
+    <string name="default_popup_window_title">弹出式窗口</string>
+    <string name="in_progress">进行中</string>
+    <string name="indeterminate">部分选中</string>
+    <string name="interact_description">"直播进行时，你设置的触发器（礼物、点赞、聊天、贴纸）可以在这部手机上依次执行步骤：点按或按住某个点、向任意方向滑动、主屏幕、返回和最近任务。
+
+该服务不会读取屏幕，也不会接收其他应用的内容。Streamingin 仅在直播期间开启它，并在直播结束后再次关闭，以便银行应用仍可打开。暂停时、Streamingin 自己的界面在前台时，或离开共享的应用时，不会执行步骤。"</string>
+    <string name="interact_summary">直播触发器可在这部手机上点按、滑动，以及按主屏幕、返回和最近任务键。</string>
+    <string name="m3c_bottom_sheet_collapse_description">收起底部动作条</string>
+    <string name="m3c_bottom_sheet_dismiss_description">关闭底部动作条</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">拖动手柄</string>
+    <string name="m3c_bottom_sheet_expand_description">展开底部动作条</string>
+    <string name="m3c_bottom_sheet_pane_title">底部动作条</string>
+    <string name="m3c_dialog">对话框</string>
+    <string name="mic_share_description">"Android 只把麦克风交给一个应用。当游戏语音聊天（或 Discord）占用麦克风时，Streamingin 的 Mode B 直播只会收到静音。有了这项服务，Android 允许 Streamingin 与游戏共用麦克风——队友仍能听到你，观众也能。
+
+该服务不会读取屏幕，不会接收其他应用的内容，除此之外也不做任何事。"</string>
+    <string name="mic_share_summary">游戏语音聊天占用麦克风时，你的声音仍会进入直播。</string>
+    <string name="not_selected">未选择</string>
+    <string name="selected">已选择</string>
+    <string name="state_empty">空白</string>
+    <string name="state_off">已关闭</string>
+    <string name="state_on">已开启</string>
+    <string name="switch_role">开关</string>
+    <string name="tab">标签页</string>
+    <string name="template_percent">百分之 %1$d。</string>
+    <string name="tooltip_description">提示</string>
+    <string name="tooltip_label">显示提示</string>
+</resources>

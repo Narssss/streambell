@@ -1,0 +1,34 @@
+.class public final Lxa8;
+.super Lx;
+
+
+# instance fields
+.field public X:Lm;
+
+.field public Y:Lw;
+
+
+# virtual methods
+.method public final c()Le0;
+    .locals 2
+
+    .line 1
+    new-instance v0, Lbk1;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lxa8;->X:Lm;
+
+    .line 4
+    .line 5
+    iget-object p0, p0, Lxa8;->Y:Lw;
+
+    .line 6
+    .line 7
+    invoke-direct {v0, v1, p0}, Lbk1;-><init>(Lq;Lq;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-object v0
+.end method

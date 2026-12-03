@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Gosh chat host</title></head>
+<body>
+<!--
+  The Gosh chat connection: Tencent's Chat SDK, in a page of OUR own.
+  Never shown, never navigated anywhere, and it loads nothing from the network
+  except Tencent's own endpoints — its HTML and the SDK bundle are local files.
+
+  WHY A PAGE AND NOT NODE
+  Tencent delivers AVChatRoom messages by HTTP long-poll. Under Node every
+  `group_open_long_polling_http_svc.get_msg` request times out after ~16s,
+  forever — and the failure is silent in the worst way: joining still returns
+  the room's last messages, so a feed looks alive while replaying history and
+  never receiving anything new. The identical code in Chromium delivers in
+  under a second. Measured 2026-09-05.
+
+  WHY THIS PAGE EXISTS AT ALL (2026-09-22)
+  Gosh's own web client stopped receiving over IM; it polls an HTTP relay that
+  carries chat but NOT `join`, and not the room's gauges. The IM room still
+  carries all of them — measured the same day: a join for a visitor we caused
+  ourselves, then a 25-minute soak with four joins from real viewers and a
+  heartbeat every 30s — so the connector reads gosh.com's page for the login
+  and the room record, and this page for what happens in the room.
+
+  IT PARSES NOTHING. Gosh wraps its record in `payload.data` (custom messages:
+  chat, tickers) or `payload.userDefinedField` (system notices: join, gauges),
+  and that is exactly the shape electron/gosh/messages.js already reads from
+  the HTTP relay. So this page forwards those two strings untouched and Node
+  does the deciding — ONE parser for both sources, and a page that cannot
+  invent a field.
+
+  TWO HOSTS, one page:
+    desktop  host-preload.js defines window.goshHost over Electron IPC
+    plugin   the engine opens this file in the browser it already drives and
+             exposes a CDP binding; the shim below builds the same surface on
+             top of it. The preload wins where it exists.
+-->
+<!--
+  ANDROID (streamingin-android): the same page, served from the APK's assets at
+  https://appassets.androidplatform.net/assets/gosh/host.html. The app injects
+  `SinHost` (a WebMessageListener limited to that origin); this one line turns
+  it into the `__goshBridge` function the plugin shim below already speaks, so
+  the rest of the page is the desktop's, unchanged. Tencent Chat SDK 3.6.7
+  (ISC), copied from the desktop's node_modules/@tencentcloud/chat/index.js.
+-->
+<script>
+if (window.SinHost && typeof window.SinHost.postMessage === 'function') {
+  window.__goshBridge = function (s) { window.SinHost.postMessage(String(s)) }
+}
+</script>
+<script src="tencent-chat.js"></script>
+<script>
+(function () {
+  'use strict'
+  if (window.goshHost) return                      // Electron: the preload won
+  var send = window.__goshBridge                   // plugin: the CDP binding
+  if (typeof send !== 'function') return           // opened by hand: do nothing
+  function post(kind, body) { try { send(JSON.stringify({ kind: kind, body: body })) } catch (e) { /* pipe gone */ } }
+  window.goshHost = {
+    msg: function (payload) { post('msg', payload) },
+    status: function (phase, detail) { post('status', { phase: String(phase || ''), detail: String(detail || '').slice(0, 300) }) },
+    log: function (line) { post('log', String(line || '').slice(0, 500)) },
+    // The engine calls window.__goshStart(cfg) / __goshStop() on this page —
+    // its own page, in its own browser. gosh.com's page is never touched.
+    onStart: function (fn) { window.__goshStart = fn; post('ready', {}) },
+    onStop: function (fn) { window.__goshStop = fn },
+  }
+})()
+</script>
+<script>
+(function () {
+  'use strict'
+  var H = window.goshHost
+  if (!H) return
+  var SDK_APP_ID = 20011275
+  var chat = null, room = '', joined = false, received = 0
+
+  // DIAGNOSTICS. Silent in a real install (the engine drops H.log unless
+  // GOSH_DEBUG is set), and the only way to see inside this page: it runs
+  // hidden on both hosts, so there is no console anyone will ever look at.
+  window.addEventListener('error', function (e) { H.log('page error: ' + (e.message || '')) })
+  // Chromium suspends work in a page it considers hidden and freezes it in
+  // the background — and a frozen page cannot even say so afterwards, which
+  // is why the transition itself is logged.
+  H.log('visibility at start: ' + document.visibilityState)
+  document.addEventListener('visibilitychange', function () { H.log('visibility -> ' + document.visibilityState) })
+  document.addEventListener('freeze', function () { H.log('the page was FROZEN by the browser') })
+  document.addEventListener('resume', function () { H.log('the page resumed') })
+
+  function onMessages(res) {
+    var T = TencentCloudChat.TYPES
+    var list = (res && res.data) || []
+    received += list.length
+    for (var i = 0; i < list.length; i++) {
+      var m = list[i], p = m.payload || {}
+      var out = {}
+      // The two channels Gosh splits its events across — chat and the
+      // platform tickers in one, join and the gauges in the other. Reading
+      // only the first is what made `join` look non-existent in 2026-09.
+      if (m.type === T.MSG_CUSTOM && typeof p.data === 'string') out.data = p.data
+      if (typeof p.userDefinedField === 'string') out.userDefinedField = p.userDefinedField
+      if (out.data || out.userDefinedField) H.msg(out)
+    }
+  }
+
+  function start(cfg) {
+    if (chat) stop()
+    room = String((cfg && cfg.imRoom) || '')
+    if (!room) { H.status('error', 'no room'); return }
+    H.status('joining', '')
+    chat = TencentCloudChat.create({ SDKAppID: SDK_APP_ID, unlimitedAVChatRoom: true })
+    chat.setLogLevel(4)
+
+    chat.on(TencentCloudChat.EVENT.MESSAGE_RECEIVED, onMessages)
+    chat.on(TencentCloudChat.EVENT.ERROR, function (e) { H.log('sdk error ' + ((e.data && e.data.code) || '?')) })
+    chat.on(TencentCloudChat.EVENT.KICKED_OUT, function () { H.status('error', 'kicked_out') })
+    chat.on(TencentCloudChat.EVENT.NET_STATE_CHANGE, function (e) {
+      var s = e.data && e.data.state
+      H.log('net ' + s)
+      // The SDK reconnects on its own; the room membership survives with it.
+      if (joined && s === TencentCloudChat.TYPES.NET_STATE_CONNECTED) H.status('joined', room)
+    })
+    chat.on(TencentCloudChat.EVENT.SDK_READY, function () {
+      H.log('SDK_READY, joining ' + room)
+      chat.joinGroup({ groupID: room, type: TencentCloudChat.TYPES.GRP_AVCHATROOM })
+        .then(function (r) {
+          joined = true
+          H.log('joinGroup ok: ' + JSON.stringify((r && r.data && r.data.status) || '').slice(0, 60))
+          H.status('joined', room)
+          // IS THE ROOM STILL THERE thirty seconds on? A silent feed can mean
+          // the SDK stopped polling or that nobody said anything; asking the
+          // SDK what it thinks it is in tells the two apart.
+          setTimeout(function () {
+            if (!chat) return
+            chat.getGroupProfile({ groupID: room })
+              .then(function (g) {
+                var pr = (g && g.data && g.data.group) || {}
+                H.log('30s: still in ' + room + ' members=' + (pr.memberCount != null ? pr.memberCount : '?') + ' received=' + received)
+              })
+              .catch(function (e) { H.log('30s: getGroupProfile failed ' + (e && e.code)) })
+          }, 30000)
+        })
+        .catch(function (err) { H.status('error', 'join ' + (err && err.code)) })
+    })
+
+    chat.login({ userID: String((cfg && cfg.userId) || ''), userSig: String((cfg && cfg.userSig) || '') })
+      .catch(function (err) { H.status('error', 'login ' + (err && err.code)) })
+  }
+
+  function stop() {
+    joined = false
+    if (!chat) { H.status('closed', ''); return }
+    var c = chat; chat = null
+    c.logout().catch(function () {}).then(function () {
+      try { c.destroy() } catch (e) { /* ignore */ }
+      H.status('closed', '')
+    })
+  }
+
+  H.onStart(start)
+  H.onStop(stop)
+})()
+</script>
+</body>
+</html>

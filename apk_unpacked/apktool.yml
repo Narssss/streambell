@@ -1,0 +1,79 @@
+version: 2.9.3
+apkFileName: app.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 26
+  targetSdkVersion: 37
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 53
+  versionName: 0.4.29
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  firebase-analytics.properties: 8
+  firebase-measurement-connector.properties: 8
+  googleid.properties: 8
+  play-services-ads-identifier.properties: 8
+  play-services-auth-api-phone.properties: 8
+  play-services-auth-base.properties: 8
+  play-services-auth-blockstore.properties: 8
+  play-services-auth.properties: 8
+  play-services-base.properties: 8
+  play-services-basement.properties: 8
+  play-services-fido.properties: 8
+  play-services-identity-credentials.properties: 8
+  play-services-measurement-api.properties: 8
+  play-services-measurement-base.properties: 8
+  play-services-measurement-impl.properties: 8
+  play-services-measurement-sdk-api.properties: 8
+  play-services-measurement-sdk.properties: 8
+  play-services-measurement.properties: 8
+  play-services-stats.properties: 8
+  play-services-tasks.properties: 8
+  org/bouncycastle/pkix/CertPathReviewerMessages.properties: 8
+  org/bouncycastle/pkix/CertPathReviewerMessages_de.properties: 8
+  org/bouncycastle/x509/CertPathReviewerMessages.properties: 8
+  org/bouncycastle/x509/CertPathReviewerMessages_de.properties: 8
+doNotCompress:
+- resources.arsc
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/seg/selfie_segmenter.tflite
+- lib/arm64-v8a/libUVCCamera.so
+- lib/arm64-v8a/libandroidx.graphics.path.so
+- lib/arm64-v8a/libdatastore_shared_counter.so
+- lib/arm64-v8a/libimage_processing_util_jni.so
+- lib/arm64-v8a/libjpeg-turbo212.so
+- lib/arm64-v8a/libstreamingin_aec3.so
+- lib/arm64-v8a/libstreamingin_df.so
+- lib/arm64-v8a/libstreamingin_rnnoise.so
+- lib/arm64-v8a/libstreamingin_usb.so
+- lib/arm64-v8a/libsurface_util_jni.so
+- lib/arm64-v8a/libtensorflowlite_jni.so
+- lib/arm64-v8a/libusb1.0.so
+- lib/arm64-v8a/libuvc.so
+- lib/arm64-v8a/libyuv.so
+- lib/armeabi-v7a/libUVCCamera.so
+- lib/armeabi-v7a/libandroidx.graphics.path.so
+- lib/armeabi-v7a/libdatastore_shared_counter.so
+- lib/armeabi-v7a/libimage_processing_util_jni.so
+- lib/armeabi-v7a/libjpeg-turbo212.so
+- lib/armeabi-v7a/libstreamingin_aec3.so
+- lib/armeabi-v7a/libstreamingin_rnnoise.so
+- lib/armeabi-v7a/libstreamingin_usb.so
+- lib/armeabi-v7a/libsurface_util_jni.so
+- lib/armeabi-v7a/libusb1.0.so
+- lib/armeabi-v7a/libuvc.so
+- lib/armeabi-v7a/libyuv.so
+- webp
+- png
+- jpg

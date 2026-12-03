@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">Autofill</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">Streamingin</string>
+    <string name="camera">Camera</string>
+    <string name="close_sheet">Close sheet</string>
+    <string name="common_google_play_services_enable_button">Enable</string>
+    <string name="common_google_play_services_enable_text">"%1$s won't work unless you enable Google Play services."</string>
+    <string name="common_google_play_services_enable_title">Enable Google Play services</string>
+    <string name="common_google_play_services_install_button">Install</string>
+    <string name="common_google_play_services_install_text">"%1$s won't run without Google Play services, which are missing from your device."</string>
+    <string name="common_google_play_services_install_title">Get Google Play services</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play services availability</string>
+    <string name="common_google_play_services_notification_ticker">Google Play services error</string>
+    <string name="common_google_play_services_unknown_issue">%1$s is having trouble with Google Play services. Please try again.</string>
+    <string name="common_google_play_services_unsupported_text">"%1$s won't run without Google Play services, which are not supported by your device."</string>
+    <string name="common_google_play_services_update_button">Update</string>
+    <string name="common_google_play_services_update_text">"%1$s won't run unless you update Google Play services."</string>
+    <string name="common_google_play_services_update_title">Update Google Play services</string>
+    <string name="common_google_play_services_updating_text">"%1$s won't run without Google Play services, which are currently updating."</string>
+    <string name="common_google_play_services_wear_update_text">New version of Google Play services needed. It will update itself shortly.</string>
+    <string name="common_open_on_phone">Open on phone</string>
+    <string name="default_error_message">Invalid input</string>
+    <string name="default_popup_window_title">Pop-Up Window</string>
+    <string name="error_busy_need_replug">The device is occupied. Please re-plug the device.</string>
+    <string name="error_messge_camera_open_busy">The device is occupied when open camera.</string>
+    <string name="error_messge_camera_open_unknown">Unknown error occurred when open camera.</string>
+    <string name="error_unknown_need_replug">Unknown error occurred. Please re-plug the device.</string>
+    <string name="gcm_defaultSenderId">826742450847</string>
+    <string name="google_api_key">AIzaSyA61tEnAbZonR-6r90bBHgE95AK3trmghQ</string>
+    <string name="google_app_id">1:826742450847:android:7e7b34591c5df3c03710aa</string>
+    <string name="in_progress">In progress</string>
+    <string name="indeterminate">Partially checked</string>
+    <string name="interact_description">"While a live runs, the triggers you set (gifts, likes, chats, stickers) can run steps on this phone in order: tap or hold a point, swipe in any direction, Home, Back and Recent apps.
+
+This service doesn't read the screen and doesn't receive other apps' content. Streamingin turns it on only during a live and off again after it, so banking apps still open. Steps don't run while paused, while Streamingin's own screen is in front, or while the shared app is left."</string>
+    <string name="interact_label">Streamingin · Interaksi live</string>
+    <string name="interact_summary">Live triggers can tap, swipe, and press Home, Back and Recents on this phone.</string>
+    <string name="m3c_bottom_sheet_collapse_description">Collapse bottom sheet</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Dismiss bottom sheet</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Drag handle</string>
+    <string name="m3c_bottom_sheet_expand_description">Expand bottom sheet</string>
+    <string name="m3c_bottom_sheet_pane_title">Bottom Sheet</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="mic_share_description">"Android gives the microphone to one app only. While a game's voice chat (or Discord) uses the mic, Streamingin's Mode B live gets silence. With this service Android lets Streamingin hear the mic together with the game — your teammates still hear you, and so do your viewers.
+
+This service doesn't read the screen, doesn't receive other apps' content, and does nothing else."</string>
+    <string name="mic_share_label">Streamingin · Mic bareng voice chat game</string>
+    <string name="mic_share_summary">"Your voice still reaches the live while a game's voice chat uses the mic."</string>
+    <string name="no_device">No USB camera found</string>
+    <string name="not_selected">Not selected</string>
+    <string name="project_id">streamingin-main</string>
+    <string name="refresh">Refresh</string>
+    <string name="select">Select USB Web Camera</string>
+    <string name="selected">Selected</string>
+    <string name="state_empty">Empty</string>
+    <string name="state_off">Off</string>
+    <string name="state_on">On</string>
+    <string name="switch_role">Switch</string>
+    <string name="tab">Tab</string>
+    <string name="template_percent">%1$d percent.</string>
+    <string name="tooltip_description">tooltip</string>
+    <string name="tooltip_label">show tooltip</string>
+</resources>

@@ -1,0 +1,569 @@
+.class public final Lyj7;
+.super Ljava/lang/Object;
+.source "r8-map-id-224c11366dac912e554cba3d8956886314e03b8d561d256e4a7180d7412b4a86"
+
+# interfaces
+.implements Landroid/view/SurfaceHolder$Callback;
+
+
+# instance fields
+.field public X:Landroid/util/Size;
+
+.field public Y:Lvj7;
+
+.field public Z:Lvj7;
+
+.field public d1:Lng1;
+
+.field public e1:Landroid/util/Size;
+
+.field public f1:Z
+
+.field public g1:Z
+
+.field public final synthetic h1:Lzj7;
+
+
+# direct methods
+.method public constructor <init>(Lzj7;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lyj7;->h1:Lzj7;
+
+    .line 5
+    .line 6
+    const/4 p1, 0x0
+
+    .line 7
+    iput-boolean p1, p0, Lyj7;->f1:Z
+
+    .line 8
+    .line 9
+    iput-boolean p1, p0, Lyj7;->g1:Z
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lyj7;->Y:Lvj7;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 6
+    .line 7
+    const-string v1, "Request canceled: "
+
+    .line 8
+    .line 9
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v1, p0, Lyj7;->Y:Lvj7;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    .line 17
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    const-string v1, "SurfaceViewImpl"
+
+    .line 22
+    .line 23
+    invoke-static {v1, v0}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Lyj7;->Y:Lvj7;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Lvj7;->c()Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_0
+
+    .line 33
+    .line 34
+    iget-object p0, p0, Lyj7;->d1:Lng1;
+
+    .line 35
+    .line 36
+    if-eqz p0, :cond_0
+
+    .line 37
+    .line 38
+    invoke-virtual {p0}, Lng1;->b()V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_0
+    return-void
+.end method
+
+.method public final b()Z
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lyj7;->h1:Lzj7;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lzj7;->e:Landroid/view/SurfaceView;
+
+    .line 4
+    .line 5
+    invoke-virtual {v1}, Landroid/view/SurfaceView;->getHolder()Landroid/view/SurfaceHolder;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    invoke-interface {v1}, Landroid/view/SurfaceHolder;->getSurface()Landroid/view/Surface;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    iget-boolean v2, p0, Lyj7;->f1:Z
+
+    .line 14
+    .line 15
+    if-nez v2, :cond_0
+
+    .line 16
+    .line 17
+    iget-object v2, p0, Lyj7;->Y:Lvj7;
+
+    .line 18
+    .line 19
+    if-eqz v2, :cond_0
+
+    .line 20
+    .line 21
+    iget-object v2, p0, Lyj7;->X:Landroid/util/Size;
+
+    .line 22
+    .line 23
+    iget-object v3, p0, Lyj7;->e1:Landroid/util/Size;
+
+    .line 24
+    .line 25
+    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
+
+    .line 29
+    if-eqz v2, :cond_0
+
+    .line 30
+    .line 31
+    const-string v2, "SurfaceViewImpl"
+
+    .line 32
+    .line 33
+    const-string v3, "Surface set on Preview."
+
+    .line 34
+    .line 35
+    invoke-static {v2, v3}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object v2, p0, Lyj7;->d1:Lng1;
+
+    .line 39
+    .line 40
+    iget-object v3, p0, Lyj7;->Y:Lvj7;
+
+    .line 41
+    .line 42
+    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    iget-object v4, v0, Lzj7;->e:Landroid/view/SurfaceView;
+
+    .line 46
+    .line 47
+    invoke-virtual {v4}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v4
+
+    .line 51
+    invoke-static {v4}, Lws8;->B(Landroid/content/Context;)Ljava/util/concurrent/Executor;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v4
+
+    .line 55
+    new-instance v5, Lqj7;
+
+    .line 56
+    .line 57
+    const/4 v6, 0x1
+
+    .line 58
+    invoke-direct {v5, v6, v2}, Lqj7;-><init>(ILjava/lang/Object;)V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v3, v1, v4, v5}, Lvj7;->a(Landroid/view/Surface;Ljava/util/concurrent/Executor;Lma1;)V
+
+    .line 62
+    .line 63
+    .line 64
+    iput-boolean v6, p0, Lyj7;->f1:Z
+
+    .line 65
+    .line 66
+    iput-boolean v6, v0, Ltx5;->d:Z
+
+    .line 67
+    .line 68
+    invoke-virtual {v0}, Ltx5;->f()V
+
+    .line 69
+    .line 70
+    .line 71
+    return v6
+
+    .line 72
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 73
+    return p0
+.end method
+
+.method public final surfaceChanged(Landroid/view/SurfaceHolder;III)V
+    .locals 0
+
+    .line 1
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string p2, "Surface changed. Size: "
+
+    .line 4
+    .line 5
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    .line 11
+    const-string p2, "x"
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p1, p4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p1
+
+    .line 23
+    const-string p2, "SurfaceViewImpl"
+
+    .line 24
+    .line 25
+    invoke-static {p2, p1}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    new-instance p1, Landroid/util/Size;
+
+    .line 29
+    .line 30
+    invoke-direct {p1, p3, p4}, Landroid/util/Size;-><init>(II)V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object p1, p0, Lyj7;->e1:Landroid/util/Size;
+
+    .line 34
+    .line 35
+    invoke-virtual {p0}, Lyj7;->b()Z
+
+    .line 36
+    .line 37
+    .line 38
+    return-void
+.end method
+
+.method public final surfaceCreated(Landroid/view/SurfaceHolder;)V
+    .locals 1
+
+    .line 1
+    const-string p1, "SurfaceViewImpl"
+
+    .line 2
+    .line 3
+    const-string v0, "Surface created."
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-boolean p1, p0, Lyj7;->g1:Z
+
+    .line 9
+    .line 10
+    if-eqz p1, :cond_0
+
+    .line 11
+    .line 12
+    iget-object p1, p0, Lyj7;->Z:Lvj7;
+
+    .line 13
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    invoke-virtual {p1}, Lvj7;->c()Z
+
+    .line 17
+    .line 18
+    .line 19
+    iget-object p1, p1, Lvj7;->i:Lrg0;
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    invoke-virtual {p1, v0}, Lrg0;->a(Ljava/lang/Object;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object v0, p0, Lyj7;->Z:Lvj7;
+
+    .line 26
+    .line 27
+    const/4 p1, 0x0
+
+    .line 28
+    iput-boolean p1, p0, Lyj7;->g1:Z
+
+    .line 29
+    .line 30
+    :cond_0
+    return-void
+.end method
+
+.method public final surfaceDestroyed(Landroid/view/SurfaceHolder;)V
+    .locals 2
+
+    .line 1
+    const-string p1, "Surface destroyed."
+
+    .line 2
+    .line 3
+    const-string v0, "SurfaceViewImpl"
+
+    .line 4
+    .line 5
+    invoke-static {v0, p1}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-boolean p1, p0, Lyj7;->f1:Z
+
+    .line 9
+    .line 10
+    if-eqz p1, :cond_0
+
+    .line 11
+    .line 12
+    iget-object p1, p0, Lyj7;->Y:Lvj7;
+
+    .line 13
+    .line 14
+    if-eqz p1, :cond_1
+
+    .line 15
+    .line 16
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 17
+    .line 18
+    const-string v1, "Surface closed "
+
+    .line 19
+    .line 20
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object v1, p0, Lyj7;->Y:Lvj7;
+
+    .line 24
+    .line 25
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p1
+
+    .line 32
+    invoke-static {v0, p1}, Lxw3;->y(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-object p1, p0, Lyj7;->Y:Lvj7;
+
+    .line 36
+    .line 37
+    iget-object p1, p1, Lvj7;->k:Lym3;
+
+    .line 38
+    .line 39
+    invoke-virtual {p1}, Lwt1;->a()V
+
+    .line 40
+    .line 41
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :cond_0
+    invoke-virtual {p0}, Lyj7;->a()V
+
+    .line 44
+    .line 45
+    .line 46
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 47
+    iput-boolean p1, p0, Lyj7;->g1:Z
+
+    .line 48
+    .line 49
+    iget-object p1, p0, Lyj7;->Y:Lvj7;
+
+    .line 50
+    .line 51
+    if-eqz p1, :cond_2
+
+    .line 52
+    .line 53
+    iput-object p1, p0, Lyj7;->Z:Lvj7;
+
+    .line 54
+    .line 55
+    :cond_2
+    const/4 p1, 0x0
+
+    .line 56
+    iput-boolean p1, p0, Lyj7;->f1:Z
+
+    .line 57
+    .line 58
+    const/4 p1, 0x0
+
+    .line 59
+    iput-object p1, p0, Lyj7;->Y:Lvj7;
+
+    .line 60
+    .line 61
+    iput-object p1, p0, Lyj7;->d1:Lng1;
+
+    .line 62
+    .line 63
+    iput-object p1, p0, Lyj7;->e1:Landroid/util/Size;
+
+    .line 64
+    .line 65
+    iput-object p1, p0, Lyj7;->X:Landroid/util/Size;
+
+    .line 66
+    .line 67
+    return-void
+.end method

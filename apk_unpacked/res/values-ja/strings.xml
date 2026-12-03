@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="androidx_compose_foundation_autofill">自動入力</string>
+    <string name="camera">カメラ</string>
+    <string name="close_sheet">シートを閉じる</string>
+    <string name="common_google_play_services_enable_button">有効にする</string>
+    <string name="common_google_play_services_enable_text">%1$sの実行には、Google Play開発者サービスの有効化が必要です。</string>
+    <string name="common_google_play_services_enable_title">Google Play開発者サービスの有効化</string>
+    <string name="common_google_play_services_install_button">インストール</string>
+    <string name="common_google_play_services_install_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いのデバイスにはインストールされていません。</string>
+    <string name="common_google_play_services_install_title">Google Play開発者サービスの入手</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 開発者サービスの利用</string>
+    <string name="common_google_play_services_notification_ticker">Google Play開発者サービスのエラー</string>
+    <string name="common_google_play_services_unknown_issue">「%1$s」で Google Play 開発者サービスに問題が発生しています。もう一度お試しください。</string>
+    <string name="common_google_play_services_unsupported_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いのデバイスではサポートされていません。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">%1$sの実行にはGoogle Play開発者サービスの更新が必要です。</string>
+    <string name="common_google_play_services_update_title">Google Play開発者サービスの更新</string>
+    <string name="common_google_play_services_updating_text">%1$sの実行にはGoogle Play開発者サービスが必要ですが、このサービスは現在更新中です。</string>
+    <string name="common_google_play_services_wear_update_text">Google Play開発者サービスの新しいバージョンが必要です。まもなく自動更新されます。</string>
+    <string name="common_open_on_phone">スマートフォンで開く</string>
+    <string name="default_error_message">入力値が無効です</string>
+    <string name="default_popup_window_title">ポップアップウィンドウ</string>
+    <string name="error_busy_need_replug">デバイスが占有されています。 もう一度デバイスを抜き差ししてください！</string>
+    <string name="error_messge_camera_open_busy">不明なエラーが発生しました。</string>
+    <string name="error_messge_camera_open_unknown">デバイスが占有されています。</string>
+    <string name="error_unknown_need_replug">不明なエラーが発生しました。 もう一度デバイスを抜き差ししてください！</string>
+    <string name="in_progress">処理しています</string>
+    <string name="indeterminate">一部 ON</string>
+    <string name="interact_description">"ライブ中、設定したトリガー（ギフト、いいね、チャット、ステッカー）で、このスマホのステップを順番に実行できます：特定のポイントのタップまたは長押し、全方向へのスライド、ホーム、戻る、最近使ったアプリ。
+
+このサービスは画面を読み取らず、ほかのアプリの内容も受け取りません。Streamingin はライブ中だけこれをオンにし、ライブ後に再びオフにするため、銀行アプリも開けます。一時停止中、Streamingin 自身の画面が前面にあるとき、共有中のアプリから離れているときは、ステップは実行されません。"</string>
+    <string name="interact_summary">ライブのトリガーで、このスマホをタップ・スライドしたり、ホーム、戻る、最近使ったアプリを押したりできます。</string>
+    <string name="m3c_bottom_sheet_collapse_description">ボトムシートを折りたたみます</string>
+    <string name="m3c_bottom_sheet_dismiss_description">ボトムシートを閉じます</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">ドラッグ ハンドル</string>
+    <string name="m3c_bottom_sheet_expand_description">ボトムシートを開きます</string>
+    <string name="m3c_bottom_sheet_pane_title">ボトムシート</string>
+    <string name="m3c_dialog">ダイアログ</string>
+    <string name="mic_share_description">"Android はマイクを 1 つのアプリにしか渡しません。ゲームのボイスチャット（または Discord）がマイクを使っている間、Streamingin の Mode B のライブには無音しか届きません。このサービスにより、Android は Streamingin がゲームと一緒にマイクを聞くことを許可します — チームメイトにも視聴者にも、あなたの声が届きます。
+
+このサービスは画面を読み取らず、ほかのアプリの内容も受け取らず、それ以外のことは何も行いません。"</string>
+    <string name="mic_share_summary">ゲームのボイスチャットがマイクを使っていても、あなたの声はライブに入ります。</string>
+    <string name="no_device">USBカメラが見つかりません</string>
+    <string name="not_selected">未選択</string>
+    <string name="refresh">更新</string>
+    <string name="select">USB カメラを選択してください</string>
+    <string name="selected">選択済み</string>
+    <string name="state_empty">なし</string>
+    <string name="state_off">OFF</string>
+    <string name="state_on">ON</string>
+    <string name="switch_role">切り替える</string>
+    <string name="tab">タブ</string>
+    <string name="template_percent">%1$dパーセント。</string>
+    <string name="tooltip_description">ツールチップ</string>
+    <string name="tooltip_label">ツールチップを表示</string>
+</resources>
